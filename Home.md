@@ -1,1 +1,11 @@
-Welcome to the dotfiles wiki!
+## yadm 
+
+TBA
+
+## zshrc
+
+TBA
+
+## codespaces
+
+TBA
